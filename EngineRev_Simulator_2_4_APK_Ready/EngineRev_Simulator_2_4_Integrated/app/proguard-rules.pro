@@ -1,0 +1,4 @@
+-keep class com.google.android.filament.** { *; }
+-keep class io.github.sceneview.** { *; }
+-keep class com.google.android.filament.utils.** { *; }
+-dontwarn com.google.android.filament.**
